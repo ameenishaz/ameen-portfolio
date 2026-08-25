@@ -75,7 +75,7 @@
     "https://www.linkedin.com/in/ameen-a-",
     "https://github.com/ameenishaz",
     "https://people.bayt.com/ameen-ambalakuth-91539090",
-    "https://www.instagram.com/a.ammee.n"
+    "https://www.instagram.com/ameeeney__?igsi=dHcxcXFiZmo3MTJr&utm_source=qr"
   ]
 }
 </script>
@@ -242,15 +242,15 @@
     .logo {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 14px;
       text-decoration: none;
       color: var(--ink)
     }
 
     .monogram {
-      width: 36px;
-      height: 36px;
-      border-radius: 12px;
+      width: 60px;
+      height: 60px;
+      border-radius: 20px;
       display: grid;
       place-items: center;
       font-family: var(--display);
@@ -258,22 +258,30 @@
       font-size: 1.15rem;
       color: #fff;
       background: linear-gradient(135deg, var(--violet), var(--pink));
-      box-shadow: 0 6px 16px rgba(109, 93, 246, .35)
+      box-shadow: 0 6px 16px rgba(109, 93, 246, .35);
+      overflow: hidden
+    }
+
+    .monogram-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block
     }
 
     .logo-name {
       font-family: var(--display);
       font-weight: 700;
-      font-size: 1.02rem;
+      font-size: 1.35rem;
       letter-spacing: -.01em;
-      line-height: 1.1
+      line-height: 1.15
     }
 
     .logo-name small {
       display: block;
       font-family: var(--mono);
       font-weight: 400;
-      font-size: .62rem;
+      font-size: .78rem;
       color: var(--muted);
       letter-spacing: .08em;
       text-transform: uppercase
@@ -695,11 +703,17 @@
       border: 1px solid var(--line);
       border-radius: var(--radius);
       padding: 22px 20px;
-      box-shadow: var(--shadow-sm)
+      box-shadow: var(--shadow-sm);
+      text-decoration: none;
+      color: inherit;
+      display: block;
+      transition: transform .2s, box-shadow .2s;
+      cursor: pointer
     }
 
     .stat:hover {
-      box-shadow: var(--shadow-md)
+      box-shadow: var(--shadow-md);
+      transform: translateY(-2px)
     }
 
     .stat .n {
@@ -1514,7 +1528,7 @@
   <nav>
     <div class="wrap nav-in">
       <a href="#top" class="logo">
-        <span class="monogram" aria-hidden="true">A</span>
+        <span class="monogram" aria-hidden="true"><img src="img/ameen-monogram.jpg" alt="Ameen" class="monogram-img" /></span>
         <span class="logo-name">Ameen Ambalakuth<small>web · IT support</small></span>
       </a>
       <div class="nav-links" id="navLinks">
@@ -1555,7 +1569,7 @@
             <div class="ticket" aria-label="Boarding pass: Jeddah to your team, gate open">
               <div class="ticket-top">
                 <div class="ticket-brand">
-                  <span class="monogram" aria-hidden="true">A</span>
+                  <span class="monogram" aria-hidden="true"><img src="img/ameen-monogram.jpg" alt="Ameen" class="monogram-img" /></span>
                   <span class="ticket-airline">AMEEN<em>// portfolio · est. 2026</em></span>
                 </div>
                 <span class="open-pill">✦ open to work</span>
@@ -1590,22 +1604,22 @@
       </div>
 
       <div class="stats">
-        <div class="stat s-violet"><span class="bar"></span>
+        <a href="#education" class="stat s-violet"><span class="bar"></span>
           <div class="n">3+</div>
           <div class="l">Qualifications</div>
-        </div>
-        <div class="stat s-pink"><span class="bar"></span>
+        </a>
+        <a href="#certifications" class="stat s-pink"><span class="bar"></span>
           <div class="n">6</div>
           <div class="l">Certifications</div>
-        </div>
-        <div class="stat s-orange"><span class="bar"></span>
+        </a>
+        <a href="#skills" class="stat s-orange"><span class="bar"></span>
           <div class="n">8+</div>
           <div class="l">Tools mastered</div>
-        </div>
-        <div class="stat s-teal"><span class="bar"></span>
+        </a>
+        <a href="#languages" class="stat s-teal"><span class="bar"></span>
           <div class="n">3</div>
           <div class="l">Languages</div>
-        </div>
+        </a>
       </div>
     </div>
   </header>
@@ -1772,7 +1786,7 @@
             <span class="chip">GitHub</span>
             <span class="chip">Antigravity</span>
           </div>
-          <h3 style="margin-top:30px">languages</h3>
+          <h3 id="languages" style="margin-top:30px">languages</h3>
           <div class="langs">
             <div class="lang l-violet">
               <div class="l">English</div>
@@ -1790,7 +1804,7 @@
         </div>
       </div>
 
-      <div style="margin-top:44px">
+      <div id="certifications" style="margin-top:44px">
         <h3>certifications</h3>
         <div class="certs">
           <div class="cert c-violet"><span class="c-dot" aria-hidden="true"></span>
@@ -1881,7 +1895,7 @@
               <path
                 d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.8 0 0 .78 0 1.75v20.5C0 23.2.8 24 1.77 24h20.45c.98 0 1.78-.8 1.78-1.75V1.75C24 .78 23.2 0 22.22 0z" />
             </svg> linkedin</a>
-          <a class="btn btn-ghost" href="https://www.instagram.com/a.ammee.n" target="_blank" rel="noopener"><svg
+          <a class="btn btn-ghost" href="https://www.instagram.com/ameeeney__?igsi=dHcxcXFiZmo3MTJr&utm_source=qr" target="_blank" rel="noopener"><svg
               viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
               stroke-linejoin="round">
               <rect x="2" y="2" width="20" height="20" rx="5" />
@@ -1895,7 +1909,7 @@
 
   <footer>
     <div class="wrap">
-      &lt;/&gt; built with <span style="color:var(--pink)">&#9829;</span> in Jeddah &middot; Ameen Ambalakuth &middot;
+      &lt;/&gt; Developed by Ameen Ambalakuth <span style="color:var(--pink)">&#9829;</span> &middot; &copy; 2026 All rights reserved &middot;
       <a href="mailto:ameen626266@gmail.com">ameen626266@gmail.com</a>
     </div>
   </footer>
