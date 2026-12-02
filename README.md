@@ -22,5 +22,5 @@ Double-click `index.html`, or drag it into any web browser.
 - Netlify / Vercel: drag this folder onto their dashboard — done.
 
 ## Contact
-Ameen Ambalakuth · Jeddah, Saudi Arabia
+Ameen Ambalakuth · Kerala, India
 ameen626266@gmail.com · https://www.linkedin.com/in/ameen-a-
